@@ -1,4 +1,4 @@
-[project_readme.md](https://github.com/user-attachments/files/36215199/project_readme.md)
+[README.md](https://github.com/user-attachments/files/36215199/project_readme.md)
 # AI-Based Task Management System for Supporting Executive Functions in Individuals with ADHD
 
 **Capstone Project – Phase A (Course 61998) | Department of Software Engineering & Information Systems, Braude College of Engineering**
