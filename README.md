@@ -79,7 +79,7 @@ The `Literature_Review_Articles/` directory contains **9 foundational academic p
 
 ## 👥 Project Team (Capstone Project – Phase A)
 
-* **Developers:** Tom Kuperman, Tehila BD
+* **Developers:** Tom Kuperman, Tehila Ben Dahan
 
 * **Advisors:** Dr. Elena Kramer, Dr. Dan Lemberg
 
